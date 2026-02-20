@@ -1,4 +1,5 @@
-## Hi there 👋
+## Quem eu sou
+Estudante do IFC Concórdia, cursando informática para internet, 3° ano do ensino médio.
 
 <!--
 **BrunoTochetto/BrunoTochetto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
