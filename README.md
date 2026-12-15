@@ -1,12 +1,25 @@
 # Olá, eu sou o Bruno Tochetto! 👋
 
+# Contato
+<div style="display:flex">
+    <a href="mailto:bruno.gmail.tochetto@gmail.com">
+        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    </a>
+    <a href="https://www.linkedin.com/in/bruno-tochetto/">
+        <img alt="Static Badge" src="https://img.shields.io/badge/LinkedIn-1?style=for-the-badge&logo=LinkedIn">
+    </a>
+    <a href="https://busca-cv-lattes.cnpq.br/curriculo/6933485936557735">
+        <img alt="Static Badge" src="https://img.shields.io/badge/Lattes-1?style=for-the-badge&logo=Lattes&color=%2306528f">
+    </a>
+</div>
+
 ## 👨‍💻 Quem eu sou
 
-Sou estudante do **Instituto Federal Catarinense, Campus Concórdia**, onde curso o **3º ano do Ensino Médio integrado ao curso Técnico em Informática para Internet**.
+Sou técnico em Informática para internet formado pelo Instituto Federal Catarinense - Campus Concórdia. Atualmente estou estudante na **Universidade de Passo Fundo**, onde curso o **Ciência da computação**.
 
-Pretendo continuar na área de desenvolvimento de software e tenho como objetivo cursar **Ciência da Computação**. Gosto de transformar ideias em soluções reais, assumir responsabilidades e participar ativamente de todas as etapas de um projeto, da organização inicial ao desenvolvimento.
+Pretendo continuar na área de desenvolvimento de software. Gosto de transformar ideias em soluções reais, assumir responsabilidades e participar ativamente de todas as etapas de um projeto, da organização inicial ao desenvolvimento.
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos em destaque realizados no IFC
 
 ### 💊 VitriaTech
 
